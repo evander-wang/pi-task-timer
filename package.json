@@ -1,0 +1,32 @@
+{
+  "name": "pi-task-timer",
+  "version": "1.0.0",
+  "description": "Show the elapsed time of the current pi agent task in the footer status bar.",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "pi-extension",
+    "statusline",
+    "task-timer"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evander-wang/pi-task-timer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/evander-wang/pi-task-timer/issues"
+  },
+  "homepage": "https://github.com/evander-wang/pi-task-timer#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/task-timer.ts"
+    ]
+  }
+}
